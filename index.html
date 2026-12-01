@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Give your old devices a second life with ReLoop.">
+  <title>ReLoop — Give Old Tech a Second Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="ReLoop home">RE<span>LOOP</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#parts">Find parts</a>
+      <a class="nav-button" href="#list-device">List a device</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">REPAIR MORE. WASTE LESS.</p>
+      <h1>Give old tech<br>a second life.</h1>
+      <p class="hero-copy">
+        Get your device checked, repair it with compatible parts,
+        or sell it to a technician. The choice is yours.
+      </p>
+      <a class="primary-button" href="#list-device">Start with your device</a>
+    </section>
+
+    <section class="intro" id="how-it-works">
+      <p class="eyebrow">A BETTER NEXT STEP</p>
+      <h2>One device. More possibilities.</h2>
+      <p>
+        ReLoop connects device owners with technicians who inspect,
+        repair, and recover useful parts from laptops, phones, and PCs.
+      </p>
+    </section>
+
+    <section class="device-form-section" id="list-device">
+      <div>
+        <p class="eyebrow">FREE FOR DEVICE OWNERS</p>
+        <h2>Tell us about your device</h2>
+        <p>
+          Share a few details. A technician can help you explore
+          repair, a direct sale, or reusable parts.
+        </p>
+      </div>
+
+      <form id="device-form">
+        <label for="device-type">Device type</label>
+        <select id="device-type" name="deviceType" required>
+          <option value="">Choose a device</option>
+          <option value="Laptop">Laptop</option>
+          <option value="Mobile phone">Mobile phone</option>
+          <option value="Desktop PC">Desktop PC</option>
+        </select>
+
+        <label for="device-model">Brand and model</label>
+        <input
+          id="device-model"
+          name="deviceModel"
+          type="text"
+          placeholder="For example, Dell Inspiron 15"
+          required
+        >
+
+        <label for="device-issue">What is the issue?</label>
+        <textarea
+          id="device-issue"
+          name="issue"
+          rows="4"
+          placeholder="Describe what is working and what is not"
+          required
+        ></textarea>
+        <label for="device-photo">Device photo (optional, up to 1 MB)</label>
+<input
+  id="device-photo"
+  name="devicePhoto"
+  type="file"
+  accept="image/*"
+>
+<p class="form-note">Upload a clear photo of the device only.</p>
+
+        <label for="customer-choice">What would you like to explore?</label>
+        <select id="customer-choice" name="customerChoice" required>
+          <option value="">Choose an option</option>
+          <option value="Repair">Repair my device</option>
+          <option value="Sell">Sell my device</option>
+          <option value="Parts">Sell reusable parts</option>
+          <option value="Advice">I am not sure yet</option>
+        </select>
+
+        <label for="area">Your city or area</label>
+        <input
+          id="area"
+          name="area"
+          type="text"
+          placeholder="For example, Chennai"
+          required
+        >
+<label for="inspection-preference">Preferred inspection option</label>
+<select id="inspection-preference" name="inspectionPreference" required>
+  <option value="">Choose an option</option>
+  <option value="Home visit">Home visit</option>
+  <option value="Technician workshop">Technician workshop</option>
+</select>
+        <button class="primary-button" type="submit">Request an inspection</button>
+        <p class="form-note">No charge to submit a device request.</p>
+      </form>
+    </section>
+
+    <section class="parts-section" id="parts">
+      <p class="eyebrow">TESTED BY TECHNICIANS</p>
+      <h2>Parts ready for a second life</h2>
+      <p>Browse reusable parts and check which device models they fit.</p>
+      <div class="parts-toolbar">
+  <label for="part-search">Search by part, device, or location</label>
+  <input
+    id="part-search"
+    type="search"
+    placeholder="Try RAM, ThinkPad, or Jaipur"
+  >
+</div>
+      <div id="parts-list" class="parts-grid">
+        <p class="empty-state">Available parts will appear here.</p>
+      </div>
+    </section>
+    <section class="technician-section" id="list-part">
+  <div>
+    <p class="eyebrow">FOR TECHNICIANS</p>
+    <h2>List a tested part</h2>
+    <p>
+      Add a working part to the ReLoop marketplace so another technician
+      can find it.
+    </p>
+  </div>
+
+  <form id="part-form">
+    <label for="part-device-type">Device type</label>
+    <select id="part-device-type" name="deviceType" required>
+      <option value="">Choose a device</option>
+      <option value="Laptop">Laptop</option>
+      <option value="Mobile phone">Mobile phone</option>
+      <option value="Desktop PC">Desktop PC</option>
+    </select>
+
+    <label for="part-device-model">Device model</label>
+    <input
+      id="part-device-model"
+      name="deviceModel"
+      type="text"
+      placeholder="For example, Lenovo ThinkPad T480"
+      required
+    >
+
+    <label for="part-name">Part name</label>
+    <input
+      id="part-name"
+      name="partName"
+      type="text"
+      placeholder="For example, 8GB DDR4 Laptop RAM"
+      required
+    >
+
+    <label for="part-condition-input">Test result and condition</label>
+    <input
+      id="part-condition-input"
+      name="condition"
+      type="text"
+      placeholder="For example, Tested and working"
+      required
+    >
+
+    <label for="compatible-models">Compatible models</label>
+    <input
+      id="compatible-models"
+      name="compatibleModels"
+      type="text"
+      placeholder="List the models this part fits"
+      required
+    >
+
+    <label for="part-price-input">Price in INR</label>
+    <input
+      id="part-price-input"
+      name="price"
+      type="number"
+      min="1"
+      placeholder="900"
+      required
+    >
+
+    <label for="part-location-input">City</label>
+    <input
+      id="part-location-input"
+      name="location"
+      type="text"
+      placeholder="Jaipur"
+      required
+    >
+
+    <label for="technician-name">Technician name</label>
+    <input
+      id="technician-name"
+      name="technician"
+      type="text"
+      placeholder="Demo Technician"
+      required
+    >
+
+    <button class="primary-button" type="submit">Add part listing</button>
+    <p class="form-note">Demo project: no payment is collected here.</p>
+  </form>
+</section>
+<section class="fee-section" id="fees">
+  <p class="eyebrow">CLEAR TECHNICIAN FEES</p>
+  <h2>See how the platform fee works</h2>
+  <p class="fee-intro">
+    Customers use ReLoop for free. This calculator shows the demo fee
+    for technician services and technician-to-technician part sales.
+  </p>
+
+  <div class="fee-calculator">
+    <label for="fee-type">Transaction type</label>
+    <select id="fee-type">
+      <option value="service">Technician service — 10% fee</option>
+      <option value="technician-sale">Part sold to another technician — 10% fee</option>
+      <option value="direct-sale">Technician buys directly from customer — no fee</option>
+    </select>
+
+    <label for="transaction-amount">Transaction amount in INR</label>
+    <input id="transaction-amount" type="number" min="0" placeholder="500">
+
+    <button class="primary-button" id="calculate-fee" type="button">
+      Calculate demo fee
+    </button>
+
+    <div class="fee-result" id="fee-result" aria-live="polite">
+      Enter an amount to see the calculation.
+    </div>
+  </div>
+</section>
+<section class="requests-section" id="inspection-requests">
+  <p class="eyebrow">TECHNICIAN VIEW · DEMO</p>
+  <h2>Inspection requests</h2>
+  <p>Review devices submitted for repair, sale, or inspection.</p>
+
+  <div id="requests-list" class="requests-grid">
+    <p class="empty-state">Loading inspection requests...</p>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#">RE<span>LOOP</span></a>
+    <p>Recover value. Reduce e-waste. Reuse what still works.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

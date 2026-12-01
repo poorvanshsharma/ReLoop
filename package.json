@@ -1,0 +1,9 @@
+{
+  "name": "reloop",
+  "version": "1.0.0",
+  "description": "A device repair and reusable parts marketplace demo",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

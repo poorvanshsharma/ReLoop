@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parts>
+  <part>
+    <id>PART-001</id>
+    <deviceType>Laptop</deviceType>
+    <deviceModel>Lenovo ThinkPad T480</deviceModel>
+    <partName>8GB DDR4 Laptop RAM</partName>
+    <condition>Tested and working</condition>
+    <compatibleModels>Lenovo ThinkPad T480</compatibleModels>
+    <price>900</price>
+    <location>Jaipur</location>
+    <technician>Demo Technician</technician>
+  </part>
+
+  <part>
+    <id>PART-1796056051227</id>
+    <deviceType>Mobile phone</deviceType>
+    <deviceModel>iPhone 17 (demo only)</deviceModel>
+    <partName>Rear camera lens cover glass (demo listing)</partName>
+    <condition>Demo listing — not physically tested</condition>
+    <compatibleModels>iphone 17 rear camera lens</compatibleModels>
+    <price>500</price>
+    <location>jaipur</location>
+    <technician>Demo Technician</technician>
+  </part>\n
+  <part>
+    <id>PART-1796060228542</id>
+    <deviceType>Laptop</deviceType>
+    <deviceModel>hp pavillion </deviceModel>
+    <partName>integrated graphic card</partName>
+    <condition>Demo listing — not physically tested</condition>
+    <compatibleModels>hp pavillions</compatibleModels>
+    <price>1900</price>
+    <location>jaipur</location>
+    <technician>Demo Technician</technician>
+  </part>\n</parts>
